@@ -1,0 +1,91 @@
+<resources>
+    <string name="app_name">Duma_WellnessApp2</string>
+    <string name="healthy_text">
+        Healthy Recipes \n\n
+        1.Fruit salad \n
+        A mix of fresh fruit like banana, apple, and oranges. \n\n
+        2.Grilled chicken \n
+        lot-fat grilled chicken served with vegetables. \n\n
+        3.Vegetable stir fry \n
+        carrots, broccoli and peppers cooked lightly. \n\n
+        4.Oatmeal Breakfast \n
+        Oats with milk and frits. \n\n
+        5.Avocado Toast \n
+        Whole grained bread topped with avocado. \n\n
+        6.Boiled Eggs \n
+        Rich in protein and easy to prepare. \n\n
+        7.Smoothie BOWL \n
+        Blended fruits with yogurt and nuts. \n\n
+        8.Brown Rice and Beans \n
+        Healthy and full of fibre. \n\n
+        9.Baked fish \n
+        Fish bakes with lemon and spices. \n\n
+        10.Greek  yogurt and Honey \n
+        Good for digestion and very nutritious.
+    </string>
+    <string name="nutrition_text">
+        Nutrition Advice \n\n
+        1.Apple \n
+        This includes pectin, a soluble fiber that aids digestion and manages cholesterol.\n\n
+        2.Avocado \n
+        daily consumption can improve cholesterol levels and gut health, making them a beneficial, yet moderate-serving staple. \n\n
+        3.Broccoli \n
+        high in Vitamin C and VitaminK, while remaining very low in calories. \n\n
+        4.Carrots \n
+        offer a rich supply of vitamins, minerals, and dietary fiber that support various aspects of health, including vision, immunity, and heart function. \n\n
+.
+    </string>
+    <string name="meditation_text">
+        Meditation \n\n
+       1. Reduced Stress and Anxiety: Helps lower levels of the stress hormone cortisol and calm the body response. \n\n
+       2.Improved Focus and Attention: Trains the brain to stay present and redirect wandering thoughts, effectively increasing attention span. \n\n
+       3.Better Emotional Health: Fosters a more positive outlook, increases self-awareness, and can reduce symptoms of depression. \n\n
+       4.Physical Health Support: May help lower blood pressure, improve sleep quality, and increase pain tolerance. \n\n
+       5.Neurological Changes: Studies suggest regular meditation can physically change the brain, such as increasing gray matter in areas related to memory and learning. \n\n
+    </string>
+    <string name="hydration_text">
+        Hydration Alert \n\n
+        1.Signs of Impending Dehydration Thirst, dark strong smelling urine, dizziness, fatigue, dry mouth, and headaches. \n\n
+        2.Physical Cognitive Symptoms Increased heart rate, confusion, low energy, muscle cramps, and decreased concentration. \n\n
+        3.High-Risk Situations High temperatures, high physical activity, or illness.\n\n
+        4.Actionable Tips Drink roughly 6-8 mugs daily, use My Water or Garmin hydration tracking apps, and eat water-based foods like fruits and vegetables.\n\n
+        5.Optimal Hydration Urine should be pale, and water is the best liquid source to manage fluid balance, especially for older adults and children\n\n
+    </string>
+    <string name="start_text">
+        Start Exercise \n\n
+        1.Start Slowly and Safely: Begin with lower intensity to avoid injury, gradually building up your endurance over time.\n\n
+        2.Warm-Up First: Always begin with 5–10 minutes of light activity, such as dynamic stretching, marching in place, or arm circles.\n\n
+        3.Establish a Routine: Schedule exercise at the same time and place to make it a daily habit.\n\n
+        4.Choose Enjoyable Activities: Pick activities you enjoy—such as walking, dancing, swimming, or cycling to make it easier to stick with them.\n\n
+        5.Beginning slowly with activities you enjoy, aiming for 150 minutes of moderate activity weekly, and incorporating both cardio and strength training\n\n
+    </string>
+    <string name="daily_text">
+        Daily Motivation \n\n
+        1.Establish Morning Momentum Start by making your bed to accomplish the first task of the day, fostering a sense of pride and momentum.\n\n
+        2.Set Small, Achievable Goals Break large objectives into smaller, daily actions to make progress feel manageable.\n\n
+        3.Move Your Body Physical activity, such as stretching or a quick workout, helps activate your mind and increase energy levels.\n\n
+        4.Curate Your Environment Surround yourself with reminders of your goals, such as quotes, books, or uplifting images.\n\n
+        5.Practice Gratitude Actively finding things to be grateful for daily can increase happiness and overall motivation.\n\n
+        6.Accept Low-Motivation Days If motivation dips, rest and take a step back rather than quitting; it is normal to have fluctuations.\n\n
+        7.Limit Distractions Create a work-focused, distraction-free environment to boost focus and productivity.\n\n
+        8.Focus on the Now Act on tasks immediately rather than waiting for  moment or allowing yesterday emotions to affect today.\n\n
+    </string>
+    <string name="Weekly_text">
+        Weekly Goals \n\n
+        1.Identify the Big 3 Focus on three high-leverage goals that yield the most valuable outcomes. \n\n
+        2.Alignment Ensure weekly goals align with longer-term objectives.\n\n
+        3.Actionable Steps Break down large goals into small, manageable daily tasks.\n\n
+        4.Time Blocking Schedule specific times in your calendar for your top priorities.\n\n
+        5.Weekly Review Reflect on what went well, what did not, and what needs to be carried over.\n\n
+        6.Balance Areas of Life Set goals across different areas, such as professional, physical, mental, social, and financial.\n\n
+    </string>
+    <string name="check_text">
+        Check Progress \n\n
+        1.Quota Measures Track daily/regular habits needed to reach goals.\n\n
+        2.Activity Measures Measure the volume of work or outputs completed.\n\n
+        3.Status Measures Check cumulative results to see how far you have come and how far is left.\n\n
+        4.Performance Measures Track capability over time to close gaps, such as test scores or fitness metrics.\n\n
+        5.Visual Indicators Use tools like Kanban boards, Gantt charts, goal jars, or simple checklists to make progress tangible.\n\n
+        6.Time-Based Check-ins Perform weekly reviews to assess what is working and monthly reflections to adjust strategies.\n\n
+    </string>
+</resources>
